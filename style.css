@@ -1,0 +1,276 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header {
+  background-color: rgb(255, 248, 243);
+  padding: 40px 0px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Open Sans", sans-serif;
+}
+
+nav > ul,
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+nav > ul,
+li,
+a {
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+nav > ul,
+li:nth-child(1-2) {
+  color: #474747;
+  font-size: 20px;
+}
+.btn {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #fd6e0a;
+  font-family: "Open Sans", sans-serif;
+  border: none;
+  cursor: pointer;
+}
+.btn1 {
+  color: #fd6e0a;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: white;
+  font-family: "Open Sans", sans-serif;
+  border: 1px solid #fd6e0a;
+  cursor: pointer;
+}
+.rs {
+  color: #fd6e0a;
+}
+.hero {
+  background-color: rgb(255, 248, 243);
+}
+.hero-parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem; /* Adds a clean gap between text and images on medium screens */
+}
+.right > .p1 {
+  color: #474747;
+  font-size: 45px;
+}
+.right > h2 {
+  font-size: 85px;
+  font-width: bold;
+}
+.right > .p2 {
+  color: #757575;
+  text-align: justify;
+}
+
+/* 1. Establish a positioning context for the images */
+.image-group {
+  position: relative;
+  display: inline-block;
+  top: -42px;
+}
+
+/* 2. Keep the main image on top and properly layered */
+.img1 {
+  position: relative;
+  z-index: 2;
+  display: block;
+  top: 80px;
+  right: -90px;
+  max-width: 70%; /* Ensures responsiveness */
+}
+
+/* 3. Position the background image precisely behind .img1 */
+.img2 {
+  position: absolute;
+  z-index: 1;
+  /* Adjust these percentages/pixels to align it exactly where you want behind the portrait */
+  top: 40%;
+  left: 0%;
+  max-width: 100%;
+}
+
+/* Quick cleanup for your buttons instead of using <br /> tags */
+.cta-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+.about-section {
+  margin-top: 120px;
+  background-color: #fff8f3;
+  padding: 50px;
+  font-family: "Open Sans", sans-serif;
+}
+.text-div1 {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  margin-top: 30px;
+}
+.text-div {
+  text-align: center;
+}
+.text-div1 > div > p {
+  color: gray;
+}
+.card {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.card-div {
+  width: 100%;
+  height: 400px;
+  margin: 5px;
+  box-shadow: 2px 2px 20px gray;
+  padding: 20px;
+  border-radius: 15px;
+}
+.card-div > p {
+  margin-top: 50px;
+  text-align: justify;
+}
+.what-i-do-section {
+  text-align: center;
+  margin-top: 100px;
+}
+.what-i-do-section > h1 {
+  font-size: 4rem;
+}
+.img-section {
+  margin-top: 130px;
+}
+.img-section > h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.imgss1 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 250px;
+  row-gap: 30px;
+  column-gap: 20px;
+
+  grid-template-areas:
+    "one two three"
+    "four two six"
+    "four five six";
+}
+
+.div1 {
+  grid-area: one;
+}
+
+.div2 {
+  grid-area: two;
+}
+
+.div3 {
+  grid-area: three;
+}
+
+.div4 {
+  grid-area: four;
+}
+
+.div5 {
+  grid-area: five;
+}
+
+.div6 {
+  grid-area: six;
+}
+
+.imgss1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.resume-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 80px;
+  padding: 20px;
+  gap: 30px;
+}
+.footer-sections {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  gap: 300px;
+}
+.h {
+  color: #fd6e0a;
+  font-size: 2.6rem;
+}
+#names {
+  width: 400px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+#names:hover {
+  border: 1px solid #fd6e0a;
+}
+#names:active {
+  border: 1px solid #fd6e0a;
+}
+.footer-left {
+  flex: 1;
+  width: 100%;
+}
+.footer-right {
+  flex: 1;
+  width: 100%;
+}
+footer {
+  height: auto;
+  background-color: #fff8f3;
+  padding: 50px 0px;
+  margin-top: 150px;
+}
+#texts {
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+#texts:hover {
+  border: 2px solid #fd6e0a;
+}
+.footers-btn {
+  padding: 8px;
+  background-color: #fd6e0a;
+  color: white;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
